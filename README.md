@@ -113,3 +113,10 @@ Reverb reserves about 17.25 KiB of internal delay memory per DSP instance (about
 The supported folder structure is **album artist/album/song**. Optional same-basename `.lrc` files provide synchronized OLED lyrics. Folder `cover.jpg`/`folder.jpg` (also `.jpeg`) or embedded FLAC JPEG can add a thumbnail. Missing or unsupported artwork leaves no placeholder. Files load at stopped track transitions. See [Lyrics and albums](docs/LYRICS_AND_ALBUMS.md) for format/memory limits and [third-party attribution](docs/THIRD_PARTY.md) for the bundled JPEG decoder.
 
 Earlier control mappings are recorded as history in [V6 changes](docs/CHANGELOG_V6.md); the table above describes the current build.
+
+
+**Contributors**
+1. Anksax
+2. R1zE_Hackz
+3. Eesha 
+4. Ren 
